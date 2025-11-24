@@ -1,0 +1,331 @@
+    /*for testing and outlining divs*/
+.test1 {
+    border: 2px solid red;
+}
+
+    /*basic body/root rules*/
+:root {
+    font-size: 18px;
+    font-family: 'Open sans';
+}
+body {
+    color: white;
+    background-color: rgba(0, 0, 0, 0.993);
+    margin: 0;
+    padding: 0;
+}
+
+    /*custom scrollbar*/
+  body::-webkit-scrollbar-track {
+    -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    background-color: #501d5e5e;
+  }
+  body::-webkit-scrollbar {
+    width: 12px;
+    background-color: #F5F5F5;
+  }
+  body::-webkit-scrollbar-thumb {
+    border-radius: 10px;
+    -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, .3);
+    background-color: #501d5e;
+  }
+  body::-webkit-scrollbar-thumb:hover {
+    background: #555;
+  }
+
+    /*customization of navbar*/
+main {
+    margin-left: 5rem;
+    padding: 1rem;
+}
+.Navbcolor1 {
+    background-color: #29272891;
+}
+.navbar {
+    width: 4rem;
+    height: 100vh;
+    position: fixed;
+    transition: width 200ms ease;
+}
+.navbar-nav {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.nav-item {
+    width: 100%;
+    height: auto;
+}
+.nav-link {
+    display: flex;
+    align-items: center;
+    height: 6rem;
+    color:#d13b86;
+}
+.link-text {
+    display: none;
+    margin-left: 1rem;
+}
+.nav-link i {
+    min-width: 3rem;
+    margin: 0 1rem;
+}
+.navbar:hover {
+    width: 16rem;
+}
+.navbar:hover .link-text{
+display: block;
+}
+.hamburger {
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+    /*navbar for mobiledevices*/
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vh;
+    z-index: 999;
+    backdrop-filter: blur(3px);
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+.menu-button {
+    display: none;
+}
+@media(max-width: 800px){
+    .hideOnMobile{
+        display: none;
+    }
+    .menu-button{
+        display: block;
+    }
+    .Navbcolor1{
+        background-color: rgba(0, 0, 0, 0);
+    }
+}
+@media(max-width: 400px){
+    .sidebar{
+        width: 100%;
+    }
+}
+
+
+    /*customization carage for "Home, What-2-Pick, How-2-Play & Just Why?*/
+.cuscontrol1 {
+    margin-left: 25px;
+}
+
+.header1 {
+    padding-left: 10%;
+    padding-right: 10%;
+    padding-top: 25%;
+    padding-bottom: 25%;
+    text-align: center;
+}
+.header2 {
+    padding-top: 25%;
+    padding-bottom: 25%;
+    text-align: center;
+}
+#StartQuote {
+    background-image: url('../img/igor-sid-dark-imperium-40k-gallery.jpg');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    text-shadow: 3px 3px #000000;
+    
+}
+#FactionTheImperium {
+    background-image: url(../img/eddy-gonz-lez-d-vila-great-crusade-40k-gallery\ \(1\).jpg);
+    background-repeat: no-repeat;
+    background-attachment: local;
+    background-position: center;
+    text-shadow: 3px 3px #000000;
+}
+#FactionTheChaos {
+    background-image: url(../img/rene-kovac-the-traitors-come-40k-gallery\ \(1\).jpg);
+    background-repeat: no-repeat;
+    background-attachment: local;
+    background-position: center;
+    text-shadow: 3px 3px #000000;
+}
+#FactionTheXenos {
+    background-image: url(../img/alex-boyd-the-fall-of-hive-jensen-40k-gallery.jpg);
+    background-repeat: no-repeat;
+    background-attachment: local;
+    background-position: center;
+    text-shadow: 3px 3px #000000;
+}
+.quote {
+    font-style: italic;
+}
+.custext1 {
+    padding-top: 75px;
+    font-size: 1.2em;
+}
+.custext2 {
+    color: #B68CC7;
+    font-size: 2.0em;
+}
+.Explanationtext {
+    text-align: center;
+}
+.ExplanationVideo {
+    text-align: center;
+}
+
+.what2pick-icons {
+    font-size: 4em;
+    text-align: center;
+    padding-bottom: 5%;
+}
+.opening2pick {
+padding-bottom: 20%;
+padding-top: 5%;
+font-size: 1.3em;
+}
+
+.CopyRights0 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.7em;
+    text-align: center;
+}
+
+
+
+
+    /*info site css-grid + flexbox*/
+ .flex-container {
+    display: flex;
+    background-color: rgba(128, 128, 128, 0.5);
+    margin-left: 64px;
+    font-family: Arial, monospace, sans-serif;
+    color: whitesmoke;
+ }
+    .infobox1 {
+        height: 550px;
+    background-color: rgb(106, 153, 255);
+    margin: 10px;
+    display: grid;
+    grid-template-columns: auto auto;
+    font-family: "Share Tech Mono", monospace, sans-serif;
+}
+.infocompanyname {
+    grid-column-start: 1;
+    grid-column-end: 6;
+    grid-row-start: 1;
+    grid-row-end: 2;
+}
+.infosurname {
+    grid-column-start: 1;
+    grid-column-end: 4;
+    grid-row-start: 2;
+    grid-row-end: 5;
+    text-align: center;
+    align-content: center;
+}
+.infoaddress {
+    grid-column-start: 4;
+    grid-column-end: 6;
+    grid-row-start: 2;
+    grid-row-end: 3;
+}
+.infophone {
+    grid-column-start: 4;
+    grid-column-end: 6;
+    grid-row-start: 3;
+    grid-row-end: 4;
+}
+.infoemail {
+    grid-column-start: 4;
+    grid-column-end: 6;
+    grid-row-start: 4;
+    grid-row-end: 5;
+}
+.infoinstag {
+    grid-row-start: 5;
+    grid-row-end: 6;
+    grid-column-start: 1;
+    grid-column-end: 2;
+}
+.infofaceb {
+    grid-row-start: 5;
+    grid-row-end: 6;
+    grid-column-start: 2;
+    grid-column-end: 3;
+}
+.twitterX {
+    grid-row-start: 5;
+    grid-row-end: 6;
+    grid-column-start: 3;
+    grid-column-end: 4;
+}
+.randomdots1 {
+    grid-row-start: 5;
+    grid-row-end: 6;
+    grid-column-start: 5;
+    grid-column-end: 6;
+}
+
+.infobox2 {
+    display: grid;
+    grid-template-columns: auto auto;
+    background-color: rgb(106, 153, 255);
+    margin: 10px;
+    font-family: "Share Tech Mono", monospace, sans-serif;
+}
+.randomdots2 {
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 1;
+    grid-row-end: 2;
+}
+.infocompanyname2 {
+    grid-column-start: 2;
+    grid-column-end: 3;
+    grid-row-start: 2;
+    grid-row-end: 3;
+    align-content: center;
+    text-align: center;
+}
+.infocardtemp {
+    grid-column-start: 3;
+    grid-column-end: 4;
+    grid-row-start: 3;
+    grid-row-end: 4;
+    text-align: end;
+    align-content: end;
+}
+
+.infobox3 {
+    background-color: rgb(106, 153, 255);
+    margin: 10px;
+}
+.infostatement {
+    height: 550px;
+    align-content: center;
+    font-size: 2em;
+    padding: 9%;
+}
+.infobox4 {
+    background-color: rgb(106, 153, 255);
+    margin: 10px;
+}
+.infolinktree {
+    align-content: center;
+    font-size: 1.5em;
+    padding: 15%;
+}
+.bluetext {
+    color: blue;
+}
